@@ -216,7 +216,7 @@ I am currently preparing for the ISTQB Foundation Level certification.
 
 Cross-platform Flutter applications for managing coffee-shop operations.
 
-- [Admin application](https://github.com/KhaledFouad/elfouad_admin)
+- [Admin application]([https://github.com/KhaledFouad/elfouad_admin](https://github.com/KhaledFouad/elfouad_admin-main))
 - [Coffee Beans application](https://github.com/KhaledFouad/elfouad_coffee_beans)
 
 ### Alzheimer’s Disease Detection
